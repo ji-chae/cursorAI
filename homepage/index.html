@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="두산베어스 공식 팬 홈페이지 - KBO 리그 프로야구팀">
+  <title>두산베어스 | DOOSAN BEARS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <img src="assets/images/doosan-bears-logo.png" alt="두산베어스 로고" class="nav__logo-img">
+        <span class="nav__logo-text">DOOSAN BEARS</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#about">팀 소개</a></li>
+        <li><a href="#outlook">시즌 전망</a></li>
+        <li><a href="#players">선수단</a></li>
+        <li><a href="#schedule">경기 일정</a></li>
+        <li><a href="#news">소식</a></li>
+        <li><a href="#contact">문의</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <div class="hero__logo-wrap">
+          <img src="assets/images/doosan-bears-logo.png" alt="두산베어스 공식 엠블럼" class="hero__logo">
+        </div>
+        <p class="hero__badge">KBO 리그 · 서울</p>
+        <h1 class="hero__title">
+          <span class="hero__title-sub">1982 —</span>
+          두산베어스
+        </h1>
+        <p class="hero__desc">
+          서울을 대표하는 프로야구의 자부심.<br>
+          잠실의 뜨거운 함성과 함께, 우리는 승리를 향해 달립니다.
+        </p>
+        <div class="hero__actions">
+          <a href="#schedule" class="btn btn--primary">경기 일정 보기</a>
+          <a href="#about" class="btn btn--outline">팀 알아보기</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num">6</span>
+            <span class="hero__stat-label">한국시리즈 우승</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">43</span>
+            <span class="hero__stat-label">시즌 역사</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">25,000+</span>
+            <span class="hero__stat-label">잠실 수용 인원</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">About Us</span>
+          <h2 class="section__title">팀 소개</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__image">
+            <div class="about__image-card">
+              <img src="assets/images/doosan-bears-logo.png" alt="두산베어스 팀 엠블럼" class="about__logo">
+            </div>
+          </div>
+          <div class="about__content">
+            <h3>서울의 곰, 두산베어스</h3>
+            <p>
+              1982년 OB 베어스로 창단하여 1999년 두산베어스로 팀명을 변경했습니다.
+              서울 잠실야구장을 홈구장으로 KBO 리그에서 활약하고 있으며,
+              6번의 한국시리즈 우승(1982, 1995, 2001, 2015, 2016, 2019)을
+              거두며 KBO 리그 최다 우승 팀 중 하나입니다.
+            </p>
+            <ul class="about__facts">
+              <li>
+                <strong>창단</strong>
+                <span>1982년</span>
+              </li>
+              <li>
+                <strong>홈구장</strong>
+                <span>서울 잠실야구장</span>
+              </li>
+              <li>
+                <strong>소속</strong>
+                <span>두산그룹</span>
+              </li>
+              <li>
+                <strong>팀 컬러</strong>
+                <span>네이비 · 화이트</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="outlook section" id="outlook">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">2026 Preview</span>
+          <h2 class="section__title">2026 시즌 전망</h2>
+          <p class="section__subtitle">검증된 지도자와 보강된 투수진, 타선이 관건인 한 해</p>
+        </div>
+
+        <div class="outlook__summary">
+          <article class="outlook__card outlook__card--positive">
+            <span class="outlook__card-label">종합 전망</span>
+            <p class="outlook__card-text">우승권에는 무리지만, <strong>가을야구 진출은 충분히 도전해 볼 만한 전력</strong>으로 평가됩니다.</p>
+          </article>
+          <article class="outlook__card outlook__card--key">
+            <span class="outlook__card-label">핵심 변수</span>
+            <p class="outlook__card-text">안정적인 투수진에 비해 야수진에 아쉬움이 남는 만큼, <strong>두산의 성패는 타선에 달려</strong> 있다고 해도 과언이 아닙니다.</p>
+          </article>
+        </div>
+
+        <div class="outlook__grid">
+          <article class="outlook__block">
+            <h3 class="outlook__block-title">새 사령탑과 코칭스태프</h3>
+            <p>
+              준비되지 않은 초보 감독 체제에서 잃어버린 3년을 보냈던 만큼, 감독 선임부터 신중하게 검토한 끝에
+              검증된 지도자인 <strong>김원형 감독</strong>을 새 사령탑으로 맞이했습니다.
+              홍원기, 손시헌, 정재훈, 이진영, 손지환 등 유능하다 평가받는 코치진의 합류로 더욱 기대감을 키우고 있습니다.
+            </p>
+          </article>
+
+          <article class="outlook__block">
+            <h3 class="outlook__block-title">FA·외국인 선수 보강</h3>
+            <p>
+              김원형 감독이 취임부터 강조해온 내부 FA <strong>이영하, 최원준, 조수행</strong> 모두 잔류에 성공했고,
+              취임 선물로 FA 최대어 유격수 <strong>박찬호</strong> 영입으로 확실한 보강이 이루어졌습니다.
+              플렉센 재영입과 잭 로그 재계약에도 성공했으며, 우타 외야수이자 툴가이인 <strong>카메론</strong>과
+              아시아 쿼터 불펜 투수 <strong>타무라</strong>를 영입하며 성공적인 외국인 선수 구성을 갖추었습니다.
+            </p>
+          </article>
+
+          <article class="outlook__block outlook__block--highlight">
+            <h3 class="outlook__block-title">투수진·수비 라인업 강화</h3>
+            <p>
+              플렉센 영입으로 더욱 두터워진 선발진은 물론, 불펜진 뎁스도 이전보다 한층 깊어졌습니다.
+              박찬호 영입으로 <strong>양의지 – 박찬호 – 정수빈</strong>의 센터라인이 더욱 안정화되었고,
+              군 전역 이후 좋은 퍼포먼스를 보여준 <strong>안재석</strong>이 3루로 이동하며 타격에 더욱 전념할 수 있는 환경이 마련되었습니다.
+            </p>
+            <ul class="outlook__list">
+              <li>지난 시즌 가능성을 보여준 내야수 박준순, 오명진, 박지훈</li>
+              <li>상무에서 기량이 만개한 윤준호의 복귀</li>
+              <li>홍성호, 김동준 등 거포 유망주의 성장 기대</li>
+            </ul>
+          </article>
+
+          <article class="outlook__block outlook__block--caution">
+            <h3 class="outlook__block-title">타선, 가장 큰 숙제</h3>
+            <p>
+              타선에 IF가 많은 점은 아킬레스건으로 작용하고 있습니다.
+              박찬호 합류로 리드오프 자리는 강화되었지만, 이전 중심타자로 활약한 김재환의 이탈과
+              강백호·김현수 영입 실패로 <strong>중심타선이 헐거워졌다</strong>는 평가를 받고 있습니다.
+              좌익수 자리 역시 확실한 주전이 없어, 좌익수·중심타자 공백을 메우는 것이 가장 큰 과제입니다.
+            </p>
+            <ul class="outlook__list">
+              <li>카메론의 KBO 적응</li>
+              <li>양석환, 강승호 등 기존 베테랑 중심타자들의 반등</li>
+              <li>김동준, 홍성호 등 거포 유망주들의 성장</li>
+              <li>삼성 시절 야수 유망주를 키운 <strong>이진영 타격코치</strong>의 합류가 위안거리</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="outlook__verdict">
+          <p>
+            지난 시즌 가능성을 보여준 야수 유망주들의 성장과 더불어,
+            기존에 부진했던 선수들의 반등이 절실히 필요한 시점입니다.
+            투수진의 안정감을 바탕으로 타선이 따라줄 때, 두산은 2026년 가을야구 도전을 현실로 만들 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="players section section--dark" id="players">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Roster</span>
+          <h2 class="section__title">2026 시즌 선수단</h2>
+          <p class="section__subtitle">두산베어스 공식 홈페이지 등록 선수 기준 · 투수 33명 · 타자 29명</p>
+        </div>
+        <div class="players__group">
+          <h3 class="players__group-title">투수 <span>33명</span></h3>
+          <div class="players__grid">
+          <article class="player-card">
+            <div class="player-card__number">1</div>
+            <div class="player-card__info">
+              <h3>박치국</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">PARK CHIGUK</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">4</div>
+            <div class="player-card__info">
+              <h3>김동주</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM DONG JU</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">12</div>
+            <div class="player-card__info">
+              <h3>타카다 타쿠토</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">TAKADA TAKUTO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">15</div>
+            <div class="player-card__info">
+              <h3>최주형</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI JU HYEONG</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">16</div>
+            <div class="player-card__info">
+              <h3>김정우</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM JEONG WOO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">17</div>
+            <div class="player-card__info">
+              <h3>박정수</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">PARK JUNG SOO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">19</div>
+            <div class="player-card__info">
+              <h3>김민규</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM MIN GYU</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">20</div>
+            <div class="player-card__info">
+              <h3>김영현</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM YOUNG HYUN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">28</div>
+            <div class="player-card__info">
+              <h3>최승용</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI SEUNG YONG</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">29</div>
+            <div class="player-card__info">
+              <h3>이병헌</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">LEE BYEONG HEON</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">30</div>
+            <div class="player-card__info">
+              <h3>양재훈</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">YANG JAE HUN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">35</div>
+            <div class="player-card__info">
+              <h3>이주호</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">LEE JOOHO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">39</div>
+            <div class="player-card__info">
+              <h3>잭 로그</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">ZACH LOGUE</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">40</div>
+            <div class="player-card__info">
+              <h3>최종인</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI JONG IN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">41</div>
+            <div class="player-card__info">
+              <h3>서준오</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">SEO JUNO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">42</div>
+            <div class="player-card__info">
+              <h3>최지강</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI JI KANG</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">43</div>
+            <div class="player-card__info">
+              <h3>이주엽</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">LEE JU YEOP</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">45</div>
+            <div class="player-card__info">
+              <h3>이용찬</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">LEE YONG CHAN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">46</div>
+            <div class="player-card__info">
+              <h3>김명신</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM MYEONG SIN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">47</div>
+            <div class="player-card__info">
+              <h3>곽빈</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">GWAK BEEN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">48</div>
+            <div class="player-card__info">
+              <h3>웨스 벤자민</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">WES BENJAMIN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">49</div>
+            <div class="player-card__info">
+              <h3>박신지</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">PARK SHIN ZI</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">50</div>
+            <div class="player-card__info">
+              <h3>이영하</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">LEE YOUNG HA</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">55</div>
+            <div class="player-card__info">
+              <h3>김유성</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM YU SEONG</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">56</div>
+            <div class="player-card__info">
+              <h3>김호준</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM HO JUN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">59</div>
+            <div class="player-card__info">
+              <h3>최준호</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI JUN HO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">61</div>
+            <div class="player-card__info">
+              <h3>최원준</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI WON JOON</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">63</div>
+            <div class="player-card__info">
+              <h3>김택연</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM TAEK YEON</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">65</div>
+            <div class="player-card__info">
+              <h3>윤태호</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">YUN TAE HO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">68</div>
+            <div class="player-card__info">
+              <h3>최민석</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI MIN SEOK</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">95</div>
+            <div class="player-card__info">
+              <h3>김한중</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM HAN JUNG</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">101</div>
+            <div class="player-card__info">
+              <h3>최우인</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">CHOI WOO IN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">104</div>
+            <div class="player-card__info">
+              <h3>김지윤</h3>
+              <p class="player-card__pos">투수</p>
+              <p class="player-card__desc">KIM JI YOON</p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="players__group">
+          <h3 class="players__group-title">포수 <span>5명</span></h3>
+          <div class="players__grid">
+          <article class="player-card">
+            <div class="player-card__number">22</div>
+            <div class="player-card__info">
+              <h3>김기연</h3>
+              <p class="player-card__pos">포수</p>
+              <p class="player-card__desc">KIM KI YEON</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">25</div>
+            <div class="player-card__info">
+              <h3>양의지</h3>
+              <p class="player-card__pos">포수</p>
+              <p class="player-card__desc">YANG EUI JI</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">26</div>
+            <div class="player-card__info">
+              <h3>박민준</h3>
+              <p class="player-card__pos">포수</p>
+              <p class="player-card__desc">PARK MIN JUN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">27</div>
+            <div class="player-card__info">
+              <h3>윤준호</h3>
+              <p class="player-card__pos">포수</p>
+              <p class="player-card__desc">YUN JUN HO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">67</div>
+            <div class="player-card__info">
+              <h3>류현준</h3>
+              <p class="player-card__pos">포수</p>
+              <p class="player-card__desc">RYU HYUN JUN</p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="players__group">
+          <h3 class="players__group-title">내야수 <span>14명</span></h3>
+          <div class="players__grid">
+          <article class="player-card">
+            <div class="player-card__number">3</div>
+            <div class="player-card__info">
+              <h3>임종성</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">IM JONG SUNG</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">5</div>
+            <div class="player-card__info">
+              <h3>박성재</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">PARK SEOUNG JAE</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">6</div>
+            <div class="player-card__info">
+              <h3>오명진</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">OH MYEONG JIN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">7</div>
+            <div class="player-card__info">
+              <h3>박찬호</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">PARK CHAN HO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">10</div>
+            <div class="player-card__info">
+              <h3>김민혁</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">KIM MIN HYEOK</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">11</div>
+            <div class="player-card__info">
+              <h3>김동준</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">KIM DONG JUN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">13</div>
+            <div class="player-card__info">
+              <h3>이유찬</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">LEE YU CHAN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">23</div>
+            <div class="player-card__info">
+              <h3>강승호</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">KANG SEUNG HO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">36</div>
+            <div class="player-card__info">
+              <h3>유니오 세베리노</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">YUNIOR SEVERINO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">37</div>
+            <div class="player-card__info">
+              <h3>박지훈</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">PARK JI HOON</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">52</div>
+            <div class="player-card__info">
+              <h3>박준순</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">PARK JUN SOON</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">53</div>
+            <div class="player-card__info">
+              <h3>양석환</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">YANG SUK HWAN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">62</div>
+            <div class="player-card__info">
+              <h3>안재석</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">AN JAE SEOK</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">117</div>
+            <div class="player-card__info">
+              <h3>심건보</h3>
+              <p class="player-card__pos">내야수</p>
+              <p class="player-card__desc">SHIM GEON BO</p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="players__group">
+          <h3 class="players__group-title">외야수 <span>10명</span></h3>
+          <div class="players__grid">
+          <article class="player-card">
+            <div class="player-card__number">2</div>
+            <div class="player-card__info">
+              <h3>김민석</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">KIM MIN SUK</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">8</div>
+            <div class="player-card__info">
+              <h3>손아섭</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">SON AH SEOP</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">9</div>
+            <div class="player-card__info">
+              <h3>전다민</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">JEON DA MIN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">14</div>
+            <div class="player-card__info">
+              <h3>류승민</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">RYU SEUNG MIN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">31</div>
+            <div class="player-card__info">
+              <h3>정수빈</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">JUNG SOO BIN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">32</div>
+            <div class="player-card__info">
+              <h3>김대한</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">KIM DAE HAN</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">33</div>
+            <div class="player-card__info">
+              <h3>김인태</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">KIM IN TAE</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">34</div>
+            <div class="player-card__info">
+              <h3>홍성호</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">HONG SEONG HO</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">51</div>
+            <div class="player-card__info">
+              <h3>조수행</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">JO SOO HAENG</p>
+            </div>
+          </article>
+          <article class="player-card">
+            <div class="player-card__number">66</div>
+            <div class="player-card__info">
+              <h3>김주오</h3>
+              <p class="player-card__pos">외야수</p>
+              <p class="player-card__desc">KIM JOO OH</p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule section" id="schedule">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Schedule</span>
+          <h2 class="section__title">2026 시즌 경기 일정</h2>
+          <p class="section__subtitle">두산베어스 공식 1군 경기 일정 기준 · 7월 9일 이후 다가오는 경기</p>
+        </div>
+        <div class="schedule__list">
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">9</span>
+              <span class="schedule__weekday">목</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">두산</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">SSG</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:30</span>
+              <span class="schedule__place">잠실야구장</span>
+              <span class="schedule__status">일반예매</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">16</span>
+              <span class="schedule__weekday">목</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">NC</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">두산</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:30</span>
+              <span class="schedule__place">창원NC파크</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">17</span>
+              <span class="schedule__weekday">금</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">NC</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">두산</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:00</span>
+              <span class="schedule__place">창원NC파크</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">18</span>
+              <span class="schedule__weekday">토</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">NC</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">두산</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:00</span>
+              <span class="schedule__place">창원NC파크</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">19</span>
+              <span class="schedule__weekday">일</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">NC</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">두산</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:00</span>
+              <span class="schedule__place">창원NC파크</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">21</span>
+              <span class="schedule__weekday">화</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">KT</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">두산</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:30</span>
+              <span class="schedule__place">수원KT위즈파크</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">22</span>
+              <span class="schedule__weekday">수</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">KT</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">두산</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:30</span>
+              <span class="schedule__place">수원KT위즈파크</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">23</span>
+              <span class="schedule__weekday">목</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">KT</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">두산</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:30</span>
+              <span class="schedule__place">수원KT위즈파크</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">24</span>
+              <span class="schedule__weekday">금</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">두산</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">삼성</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:30</span>
+              <span class="schedule__place">잠실야구장</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+          <div class="schedule__item">
+            <div class="schedule__date">
+              <span class="schedule__month">7월</span>
+              <span class="schedule__day">25</span>
+              <span class="schedule__weekday">토</span>
+            </div>
+            <div class="schedule__match">
+              <span class="schedule__home">두산</span>
+              <span class="schedule__vs">VS</span>
+              <span class="schedule__away">삼성</span>
+            </div>
+            <div class="schedule__info">
+              <span class="schedule__time">18:00</span>
+              <span class="schedule__place">잠실야구장</span>
+              <span class="schedule__status">경기전</span>
+            </div>
+          </div>
+        </div>
+        <p class="schedule__source">
+          <a href="https://www.doosanbears.com/game/first" target="_blank" rel="noopener noreferrer">공식 경기 일정 전체 보기</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="news section section--dark" id="news">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">News</span>
+          <h2 class="section__title">팀 소식</h2>
+        </div>
+        <div class="news__grid">
+          <article class="news-card news-card--featured">
+            <div class="news-card__tag">Featured</div>
+            <h3>2026 시즌 전망 — 투수진은 탄탄, 타선이 관건</h3>
+            <p>김원형 감독 체제와 박찬호·플렉센 영입으로 전력이 보강됐지만, 중심타선과 좌익수 공백이 올 시즌 최대 변수입니다.</p>
+            <time datetime="2026-03-20">2026.03.20</time>
+          </article>
+          <article class="news-card">
+            <h3>팬 감사의 날 개최 안내</h3>
+            <p>시즌을 앞두고 팬 여러분께 감사드리는 특별한 행사를 준비했습니다.</p>
+            <time datetime="2026-03-10">2026.03.10</time>
+          </article>
+          <article class="news-card">
+            <h3>신규 유니폼 공개</h3>
+            <p>2026 시즌을 위한 새로운 홈·원정 유니폼을 공개합니다.</p>
+            <time datetime="2026-02-28">2026.02.28</time>
+          </article>
+          <article class="news-card">
+            <h3>스프링캠프 성료 보고</h3>
+            <p>2026 스프링캠프를 성공적으로 마치고 정규시즌을 준비합니다.</p>
+            <time datetime="2026-02-20">2026.02.20</time>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section" id="contact">
+      <div class="container">
+        <div class="cta__content">
+          <h2>함께 응원해 주세요</h2>
+          <p>두산베어스와 함께하는 모든 팬 여러분께 감사드립니다.<br>잠실에서 만나요!</p>
+          <div class="cta__links">
+            <a href="https://www.doosanbears.com" target="_blank" rel="noopener noreferrer" class="btn btn--primary">공식 홈페이지</a>
+            <a href="mailto:info@doosanbears.com" class="btn btn--outline">문의하기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="assets/images/doosan-bears-logo.png" alt="두산베어스 로고" class="footer__logo-img">
+          <span>DOOSAN BEARS</span>
+        </div>
+        <p>서울특별시 송파구 올림픽로 25<br>잠실야구장</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about">팀 소개</a>
+        <a href="#outlook">시즌 전망</a>
+        <a href="#players">선수단</a>
+        <a href="#schedule">경기 일정</a>
+        <a href="#news">소식</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Doosan Bears Fan Page. 비공식 팬 페이지입니다.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
